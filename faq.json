@@ -1,0 +1,190 @@
+{
+  "faqs": [
+    {
+      "id": "about_website",
+      "patterns": [
+        "what is your website about",
+        "what does your website does",
+        "for what i can use your website",
+        "tell me about your website"
+      ],
+      "tags": ["about", "website"],
+      "answer": "HBD is a digital Marketing Comapny."
+    },
+    {
+      "id": "update_profile",
+      "patterns": [
+        "how to update my profile",
+        "edit profile details",
+        "change profile information",
+        "update personal information"
+      ],
+      "tags": ["profile", "account"],
+      "answer": "To update your profile, go to Account Settings and edit your personal information."
+    },
+    {
+      "id": "change_email",
+      "patterns": [
+        "change email address",
+        "update my email",
+        "edit email address",
+        "replace registered email"
+      ],
+      "tags": ["email", "account"],
+      "answer": "You can change your email address from Account Settings under the Email section."
+    },
+    {
+      "id": "delete_account",
+      "patterns": [
+        "delete my account",
+        "remove my account",
+        "close account permanently",
+        "how to delete account"
+      ],
+      "tags": ["account", "security"],
+      "answer": "To delete your account, go to Account Settings and select Delete Account. This action is permanent."
+    },
+    {
+      "id": "email_not_received",
+      "patterns": [
+        "did not receive email",
+        "email not coming",
+        "verification email missing",
+        "password reset email not received"
+      ],
+      "tags": ["email", "verification"],
+      "answer": "Please check your spam folder. If the email is still missing, try resending it from the website."
+    },
+    {
+      "id": "verify_account",
+      "patterns": [
+        "verify my account",
+        "account verification",
+        "how to verify email",
+        "verify email address"
+      ],
+      "tags": ["verification", "account"],
+      "answer": "Click the verification link sent to your email after registration to verify your account."
+    },
+    {
+      "id": "logout",
+      "patterns": [
+        "how to logout",
+        "sign out",
+        "log out of my account",
+        "logout from website"
+      ],
+      "tags": ["account", "logout"],
+      "answer": "Click on your profile icon and select Logout to sign out of your account."
+    },
+    {
+      "id": "browser_support",
+      "patterns": [
+        "which browsers are supported",
+        "browser compatibility",
+        "supported browsers",
+        "does it work on chrome firefox"
+      ],
+      "tags": ["browser", "compatibility"],
+      "answer": "The website works best on modern browsers like Chrome, Firefox, Edge, and Safari."
+    },
+    {
+      "id": "mobile_support",
+      "patterns": [
+        "does it work on mobile",
+        "mobile support",
+        "use website on phone",
+        "is there a mobile version"
+      ],
+      "tags": ["mobile", "compatibility"],
+      "answer": "Yes, the website is fully responsive and works on mobile devices."
+    },
+    {
+      "id": "payment_methods",
+      "patterns": [
+        "payment methods",
+        "how can i pay",
+        "supported payment options",
+        "available payment methods"
+      ],
+      "tags": ["payment", "billing"],
+      "answer": "We support major credit cards and online payment methods listed on the payment page."
+    },
+    {
+      "id": "refund_policy",
+      "patterns": [
+        "refund policy",
+        "can i get a refund",
+        "how to request refund",
+        "refund process"
+      ],
+      "tags": ["refund", "billing"],
+      "answer": "Refunds are handled according to our refund policy. Please contact support with your order details."
+    },
+    {
+      "id": "page_not_loading",
+      "patterns": [
+        "page not loading",
+        "website not opening",
+        "site is slow",
+        "page stuck loading"
+      ],
+      "tags": ["performance", "error"],
+      "answer": "Try refreshing the page, clearing your browser cache, or checking your internet connection."
+    },
+    {
+      "id": "permission_denied",
+      "patterns": [
+        "permission denied",
+        "access denied",
+        "not authorized",
+        "do not have access"
+      ],
+      "tags": ["permission", "access"],
+      "answer": "You may not have permission to access this page. Please check your account role or contact support."
+    },
+    {
+      "id": "file_upload_issue",
+      "patterns": [
+        "file upload failed",
+        "cannot upload file",
+        "upload not working",
+        "error uploading file"
+      ],
+      "tags": ["upload", "error"],
+      "answer": "Make sure the file format and size meet the requirements, then try uploading again."
+    },
+    {
+      "id": "password_rules",
+      "patterns": [
+        "password requirements",
+        "password rules",
+        "how strong should password be",
+        "password format"
+      ],
+      "tags": ["password", "security"],
+      "answer": "Passwords must include a minimum length, at least one number, and one special character."
+    },
+    {
+      "id": "session_expired",
+      "patterns": [
+        "session expired",
+        "logged out automatically",
+        "why was i logged out",
+        "session timeout"
+      ],
+      "tags": ["session", "security"],
+      "answer": "For security reasons, sessions expire after inactivity. Please log in again."
+    },
+    {
+      "id": "contact_support",
+      "patterns": [
+        "contact support",
+        "customer service",
+        "how to get help"
+      ],
+      "tags": ["contact", "reach"],
+      "answer": "Use the Contact Us page or email support@example.com."
+    }
+  ]
+}
