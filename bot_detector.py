@@ -2,28 +2,32 @@
 
 import re
 
-def is_bot(query: str) -> bool:
-    if not query:
+def is_bot(text: str) -> bool:
+    if not text:
         return True
 
-    q = query.strip()
+    text = text.strip()
 
-    # Too short or too long
-    if len(q) < 2 or len(q) > 300:
-        return True
+    # ✅ Allow numeric commands like 1, 2, 3
+    if text.isdigit() and len(text) <= 2:
+        return False
 
-    # Excessive URLs
-    if len(re.findall(r"http[s]?://", q)) > 2:
-        return True
+    # ❌ Block scripts / injections
+    suspicious_patterns = [
+        r"<script",
+        r"</script>",
+        r"drop\s+table",
+        r"delete\s+from",
+        r"insert\s+into",
+        r"update\s+.*\s+set",
+        r"--",
+        r";--",
+        r";",
+    ]
 
-    # Repeated characters (spam)
-    if re.search(r"(.)\1{6,}", q):
-        return True
-
-    # Too many special characters
-    special_ratio = sum(not c.isalnum() and not c.isspace() for c in q) / len(q)
-    if special_ratio > 0.4:
-        return True
+    for pattern in suspicious_patterns:
+        if re.search(pattern, text, re.IGNORECASE):
+            return True
 
     return False
 
