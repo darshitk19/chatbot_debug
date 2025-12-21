@@ -3,188 +3,460 @@
     {
       "id": "about_website",
       "patterns": [
-        "what is your website about",
-        "what does your website does",
-        "for what i can use your website",
-        "tell me about your website"
+        "what is city hang around",
+        "what is this website about",
+        "what does cityhangaround do",
+        "purpose of city hang around",
+        "why should i use this website",
+        "what can i find on city hang around"
       ],
-      "tags": ["about", "website"],
-      "answer": "HBD is a digital Marketing Comapny."
+      "tags": ["about", "website", "platform"],
+      "answer": "CityHangAround is a city discovery platform that helps users explore places, hangout spots, food locations, and popular destinations within a city. The website is designed to help people decide where to go and what to explore locally."
     },
     {
-      "id": "update_profile",
+      "id": "about_us",
       "patterns": [
-        "how to update my profile",
-        "edit profile details",
-        "change profile information",
-        "update personal information"
+        "about us",
+        "who runs city hang around",
+        "who created this website",
+        "company behind city hang around",
+        "who are you"
       ],
-      "tags": ["profile", "account"],
-      "answer": "To update your profile, go to Account Settings and edit your personal information."
+      "tags": ["about", "company"],
+      "answer": "CityHangAround is built to make local exploration easier by organizing city places, hangout spots, and attractions in one place. The goal is to provide useful and accessible information for people looking to explore their city."
     },
     {
-      "id": "change_email",
+      "id": "how_to_use_website",
       "patterns": [
-        "change email address",
-        "update my email",
-        "edit email address",
-        "replace registered email"
+        "how to use this website",
+        "how does city hang around work",
+        "how can i explore places",
+        "how to find locations",
+        "how to browse hangout spots"
       ],
-      "tags": ["email", "account"],
-      "answer": "You can change your email address from Account Settings under the Email section."
+      "tags": ["usage", "navigation"],
+      "answer": "You can use CityHangAround by browsing categories, searching for places, or exploring city-specific listings. Simply open a category or listing to view details about locations and hangout spots."
     },
     {
-      "id": "delete_account",
+      "id": "search_places",
       "patterns": [
-        "delete my account",
-        "remove my account",
-        "close account permanently",
-        "how to delete account"
+        "how to search places",
+        "find places in my city",
+        "search for hangout spots",
+        "where can i search locations",
+        "how to look for places"
       ],
-      "tags": ["account", "security"],
-      "answer": "To delete your account, go to Account Settings and select Delete Account. This action is permanent."
+      "tags": ["search", "places"],
+      "answer": "Use the search or browsing features on the website to find places based on city, category, or interest. Listings provide information to help you decide where to go."
     },
     {
-      "id": "email_not_received",
+      "id": "view_place_details",
       "patterns": [
-        "did not receive email",
-        "email not coming",
-        "verification email missing",
-        "password reset email not received"
+        "how to view place details",
+        "see details of a location",
+        "open place information",
+        "view hangout information"
       ],
-      "tags": ["email", "verification"],
-      "answer": "Please check your spam folder. If the email is still missing, try resending it from the website."
+      "tags": ["places", "details"],
+      "answer": "Click on any place or listing to view its details. Each listing provides information relevant to that location to help users understand what the place offers."
     },
     {
-      "id": "verify_account",
+      "id": "account_required",
       "patterns": [
-        "verify my account",
-        "account verification",
-        "how to verify email",
-        "verify email address"
+        "do i need an account",
+        "is login required",
+        "can i use website without account",
+        "do i need to sign up"
       ],
-      "tags": ["verification", "account"],
-      "answer": "Click the verification link sent to your email after registration to verify your account."
+      "tags": ["account", "access"],
+      "answer": "Most content on CityHangAround can be browsed without creating an account. Certain features may require login if account-based functionality is enabled."
     },
     {
-      "id": "logout",
+      "id": "create_account",
       "patterns": [
-        "how to logout",
-        "sign out",
-        "log out of my account",
-        "logout from website"
+        "how to create account",
+        "sign up on website",
+        "register on city hang around",
+        "create new account"
       ],
-      "tags": ["account", "logout"],
-      "answer": "Click on your profile icon and select Logout to sign out of your account."
+      "tags": ["account", "registration"],
+      "answer": "If account registration is available, you can create an account by visiting the registration page and submitting the required details."
     },
     {
-      "id": "browser_support",
+      "id": "login_issue",
       "patterns": [
-        "which browsers are supported",
-        "browser compatibility",
-        "supported browsers",
-        "does it work on chrome firefox"
+        "cannot login",
+        "login not working",
+        "unable to sign in",
+        "login problem"
       ],
-      "tags": ["browser", "compatibility"],
-      "answer": "The website works best on modern browsers like Chrome, Firefox, Edge, and Safari."
+      "tags": ["login", "error"],
+      "answer": "If you are facing login issues, ensure your credentials are correct. If the problem continues, try resetting your password or contacting support."
+    },
+    {
+      "id": "password_reset",
+      "patterns": [
+        "forgot password",
+        "reset my password",
+        "recover account password",
+        "password recovery"
+      ],
+      "tags": ["password", "security"],
+      "answer": "Use the password reset option on the login page to receive instructions for creating a new password."
     },
     {
       "id": "mobile_support",
       "patterns": [
-        "does it work on mobile",
-        "mobile support",
-        "use website on phone",
-        "is there a mobile version"
+        "is website mobile friendly",
+        "does it work on phone",
+        "mobile version available",
+        "use city hang around on mobile"
       ],
       "tags": ["mobile", "compatibility"],
-      "answer": "Yes, the website is fully responsive and works on mobile devices."
+      "answer": "CityHangAround is designed to be responsive and can be accessed on mobile devices using a modern web browser."
     },
     {
-      "id": "payment_methods",
+      "id": "browser_support",
       "patterns": [
-        "payment methods",
-        "how can i pay",
-        "supported payment options",
-        "available payment methods"
+        "supported browsers",
+        "which browser should i use",
+        "browser compatibility",
+        "best browser for website"
       ],
-      "tags": ["payment", "billing"],
-      "answer": "We support major credit cards and online payment methods listed on the payment page."
+      "tags": ["browser", "technical"],
+      "answer": "The website works best on modern browsers such as Chrome, Firefox, Edge, and Safari."
     },
     {
-      "id": "refund_policy",
+      "id": "page_loading_issue",
       "patterns": [
-        "refund policy",
-        "can i get a refund",
-        "how to request refund",
-        "refund process"
-      ],
-      "tags": ["refund", "billing"],
-      "answer": "Refunds are handled according to our refund policy. Please contact support with your order details."
-    },
-    {
-      "id": "page_not_loading",
-      "patterns": [
-        "page not loading",
-        "website not opening",
-        "site is slow",
-        "page stuck loading"
+        "website not loading",
+        "page not opening",
+        "site loading slow",
+        "page stuck"
       ],
       "tags": ["performance", "error"],
-      "answer": "Try refreshing the page, clearing your browser cache, or checking your internet connection."
+      "answer": "If pages are not loading properly, refresh the page, check your internet connection, or try opening the website in another browser."
     },
     {
-      "id": "permission_denied",
+      "id": "content_accuracy",
       "patterns": [
-        "permission denied",
-        "access denied",
-        "not authorized",
-        "do not have access"
+        "is information accurate",
+        "are place details correct",
+        "how reliable is the data",
+        "accuracy of listings"
       ],
-      "tags": ["permission", "access"],
-      "answer": "You may not have permission to access this page. Please check your account role or contact support."
-    },
-    {
-      "id": "file_upload_issue",
-      "patterns": [
-        "file upload failed",
-        "cannot upload file",
-        "upload not working",
-        "error uploading file"
-      ],
-      "tags": ["upload", "error"],
-      "answer": "Make sure the file format and size meet the requirements, then try uploading again."
-    },
-    {
-      "id": "password_rules",
-      "patterns": [
-        "password requirements",
-        "password rules",
-        "how strong should password be",
-        "password format"
-      ],
-      "tags": ["password", "security"],
-      "answer": "Passwords must include a minimum length, at least one number, and one special character."
-    },
-    {
-      "id": "session_expired",
-      "patterns": [
-        "session expired",
-        "logged out automatically",
-        "why was i logged out",
-        "session timeout"
-      ],
-      "tags": ["session", "security"],
-      "answer": "For security reasons, sessions expire after inactivity. Please log in again."
+      "tags": ["content", "trust"],
+      "answer": "CityHangAround aims to provide accurate and useful information, but details may change over time. Users are encouraged to verify information directly with the place if needed."
     },
     {
       "id": "contact_support",
       "patterns": [
-        "contact support",
-        "customer service",
-        "how to get help"
+        "how to contact support",
+        "contact city hang around",
+        "how to get help",
+        "support email"
       ],
-      "tags": ["contact", "reach"],
-      "answer": "Use the Contact Us page or email support@example.com."
+      "tags": ["contact", "support"],
+      "answer": "You can reach out using the Contact Us page available on the website for any questions or support requests."
+    },
+    {
+      "id": "report_issue",
+      "patterns": [
+        "report a problem",
+        "report incorrect information",
+        "report website issue",
+        "how to report error"
+      ],
+      "tags": ["report", "issue"],
+      "answer": "If you notice incorrect information or technical issues, use the contact form to report the problem so it can be reviewed."
+    },
+    {
+      "id": "future_updates",
+      "patterns": [
+        "future features",
+        "upcoming updates",
+        "new features coming",
+        "website updates"
+      ],
+      "tags": ["updates", "features"],
+      "answer": "CityHangAround may introduce new features and improvements over time to enhance user experience and expand available content."
+    },
+    {
+      "id": "add_business",
+      "patterns": [
+        "how to add business",
+        "add my business on website",
+        "how can i add my shop",
+        "submit business listing",
+        "add place to city hang around"
+      ],
+      "tags": ["business", "listing", "add"],
+      "answer": "To add a business or place, look for an option related to adding or submitting a listing on the website. Fill in the required business details and submit the form for review if applicable."
+    },
+    {
+      "id": "list_business",
+      "patterns": [
+        "how to list my business",
+        "business listing process",
+        "list my shop on city hang around",
+        "how to get my business listed"
+      ],
+      "tags": ["business", "listing"],
+      "answer": "Businesses can be listed by submitting their information through the listing or submission section of the website. Once submitted, the listing may be reviewed before being published."
+    },
+    {
+      "id": "upload_business_details",
+      "patterns": [
+        "how to upload business details",
+        "upload shop information",
+        "add business information",
+        "submit place details"
+      ],
+      "tags": ["business", "upload"],
+      "answer": "When adding a business, you will be asked to provide details such as name, category, location, and description. Make sure the information is accurate before submitting."
+    },
+    {
+      "id": "upload_images",
+      "patterns": [
+        "how to upload images",
+        "upload business photos",
+        "add images to listing",
+        "upload place pictures"
+      ],
+      "tags": ["upload", "images"],
+      "answer": "If image upload is available, you can add photos while submitting or editing a listing. Ensure images meet the supported format and size requirements."
+    },
+    {
+      "id": "edit_business_listing",
+      "patterns": [
+        "edit business listing",
+        "update business information",
+        "change listing details",
+        "modify my business listing"
+      ],
+      "tags": ["business", "edit"],
+      "answer": "To edit a business listing, access the listing management section if available and update the required details. Changes may be reviewed before being applied."
+    },
+    {
+      "id": "business_approval",
+      "patterns": [
+        "business approval process",
+        "how long does listing approval take",
+        "listing review process",
+        "is business listing approved automatically"
+      ],
+      "tags": ["business", "approval"],
+      "answer": "Submitted business listings may go through a review process to ensure accuracy and relevance. Approval time can vary depending on verification requirements."
+    },
+    {
+      "id": "remove_business_listing",
+      "patterns": [
+        "remove my business listing",
+        "delete business from website",
+        "how to remove shop listing",
+        "unlist my business"
+      ],
+      "tags": ["business", "remove"],
+      "answer": "If you need to remove a business listing, contact support or use the listing management option if available to request removal."
+    },
+    {
+      "id": "who_can_add_business",
+      "patterns": [
+        "who can add business",
+        "can anyone list a business",
+        "eligibility for business listing",
+        "who is allowed to add listings"
+      ],
+      "tags": ["business", "access"],
+      "answer": "Business listings are typically added by business owners or authorized representatives. Some listings may require verification before being published."
+    },
+    {
+      "id": "cost_for_listing",
+      "patterns": [
+        "is business listing free",
+        "cost to list business",
+        "business listing charges",
+        "do i have to pay to add business"
+      ],
+      "tags": ["business", "pricing"],
+      "answer": "Whether business listings are free or paid depends on the website's listing policy. Please check the website for any pricing or promotional details."
+    },
+    {
+      "id": "business_visibility",
+      "patterns": [
+        "how long until my business appears",
+        "when will my listing be visible",
+        "business listing not showing",
+        "listing visibility time"
+      ],
+      "tags": ["business", "visibility"],
+      "answer": "After submission and approval, business listings should appear on the website. If a listing is not visible, it may still be under review."
+    },
+    {
+      "id": "claim_business",
+      "patterns": [
+        "how to claim my business",
+        "claim business listing",
+        "if my business is already listed",
+        "how do i take ownership of my business page"
+      ],
+      "tags": ["business", "claim"],
+      "answer": "If your business is already listed, you can claim it by verifying ownership through the website's business claim process, which may involve providing business proof or contact details."
+    },
+    {
+      "id": "search_by_city",
+      "patterns": [
+        "how to find places in my city",
+        "search by city",
+        "browse city listings",
+        "choose a city on website"
+      ],
+      "tags": ["search", "location"],
+      "answer": "Use the city selector or search by city name to explore local listings, events, services, restaurants, and groups specific to that city."
+    },
+    {
+      "id": "browse_categories",
+      "patterns": [
+        "how to browse restaurants",
+        "find hotels",
+        "services in my area",
+        "categories of places"
+      ],
+      "tags": ["navigation", "categories"],
+      "answer": "Navigate the website's category menu to browse listings by type such as restaurants, hotels, services, shopping, and more within your chosen city."
+    },
+    {
+      "id": "view_events",
+      "patterns": [
+        "how to find events",
+        "local events",
+        "what events are available",
+        "upcoming events near me"
+      ],
+      "tags": ["events", "explore"],
+      "answer": "Visit the Events page to view current and upcoming local events such as concerts, fairs, workshops, and community meetups."
+    },
+    {
+      "id": "join_groups",
+      "patterns": [
+        "how to join groups",
+        "what are community groups",
+        "social groups on website",
+        "how to participate in community"
+      ],
+      "tags": ["community", "groups"],
+      "answer": "Use the Groups section to find and join community groups based on interests like health, hobbies, or local discussions. You can engage and share content with group members."
+    },
+    {
+      "id": "social_login",
+      "patterns": [
+        "login with google",
+        "facebook login",
+        "sign in with social account",
+        "login options"
+      ],
+      "tags": ["login", "account"],
+      "answer": "CityHangAround allows login using email/password or social accounts such as Google or Facebook for quick access."
+    },
+    {
+      "id": "privacy_policy",
+      "patterns": [
+        "privacy policy",
+        "how is my data used",
+        "what information is collected",
+        "data protection"
+      ],
+      "tags": ["privacy", "data"],
+      "answer": "The site collects user data such as account details, usage information, and business listing information to provide and improve services. You can review the full privacy policy on the dedicated policy page."
+    },
+    {
+      "id": "save_places",
+      "patterns": [
+        "save places",
+        "bookmark a place",
+        "add place to favorites",
+        "save hangout spot",
+        "where are my saved places"
+      ],
+      "tags": ["user", "saved", "favorites"],
+      "answer": "Logged-in users can save or bookmark places to easily access them later. Saved places are available in the user account section for quick reference."
+    },
+    {
+      "id": "follow_business",
+      "patterns": [
+        "follow a business",
+        "follow a place",
+        "get updates from business",
+        "how to follow listings"
+      ],
+      "tags": ["follow", "business"],
+      "answer": "Users can follow businesses or places to stay updated with changes, posts, or announcements related to those listings."
+    },
+    {
+      "id": "user_profile",
+      "patterns": [
+        "what is my profile for",
+        "why do i need a profile",
+        "user profile purpose",
+        "profile on city hang around"
+      ],
+      "tags": ["profile", "user"],
+      "answer": "Your user profile helps personalize your experience by storing saved places, group participation, business interactions, and account activity."
+    },
+    {
+      "id": "comment_on_places",
+      "patterns": [
+        "how to comment",
+        "add comment on place",
+        "post a comment",
+        "leave feedback"
+      ],
+      "tags": ["comment", "interaction"],
+      "answer": "Logged-in users can comment on listings, posts, or discussions where commenting is enabled to share opinions or feedback."
+    },
+    {
+      "id": "attend_events",
+      "patterns": [
+        "how to attend events",
+        "join an event",
+        "register for events",
+        "event participation"
+      ],
+      "tags": ["events", "user"],
+      "answer": "Users can view and participate in listed events. Some events may require confirmation or registration through the event page."
+    },
+    {
+      "id": "add_event",
+      "patterns": [
+        "how to add event",
+        "post an event",
+        "create new event",
+        "submit local event"
+      ],
+      "tags": ["events", "create"],
+      "answer": "If enabled, users or businesses can add events by submitting event details through the events section. Events may require review before being published."
+    },
+    {
+      "id": "notifications",
+      "patterns": [
+        "notifications",
+        "how do i get updates",
+        "alerts from website",
+        "activity notifications"
+      ],
+      "tags": ["notifications", "updates"],
+      "answer": "Users may receive notifications related to saved places, followed businesses, group activity, or events."
+    },
+    {
+      "id": "report_content",
+      "patterns": [
+        "report content",
+        "report business",
+        "report inappropriate post",
+        "flag content"
+      ],
+      "tags": ["report", "moderation"],
+      "answer": "If you encounter incorrect or inappropriate content, you can report it using available reporting options or by contacting support."
     }
   ]
 }
