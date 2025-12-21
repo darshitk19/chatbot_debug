@@ -1,0 +1,14 @@
+{
+  "faqs": [
+    {
+      "id": "missed_question",
+      "patterns": [
+        "refund my money"
+      ],
+      "tags": [
+        "unanswered"
+      ],
+      "answer": ""
+    }
+  ]
+}

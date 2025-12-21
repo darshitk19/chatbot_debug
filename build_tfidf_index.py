@@ -22,7 +22,8 @@ def build_index():
 
     vectorizer = TfidfVectorizer(
         lowercase=True,
-        stop_words="english"
+        analyzer="char_wb",
+        ngram_range=(3, 5)
     )
 
     tfidf_matrix = vectorizer.fit_transform(questions)

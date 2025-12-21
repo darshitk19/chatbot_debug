@@ -1,43 +1,37 @@
-# fast_result.py
-
+import json
 import joblib
 import numpy as np
 import os
 from sklearn.metrics.pairwise import cosine_similarity
-from openpyxl import Workbook, load_workbook
-from llm_client import call_llm
-from models import MODEL
+
+TFIDF_FILE = "tfidf_index.joblib"
+MISSED_FAQ_FILE = "missed_faq.json"
+SIMILARITY_THRESHOLD = 0.35
+
+DEFAULT_ANSWER = "Sorry, I don't have an answer for that right now. Describe you'r question in detail"
+
+tfidf_data = joblib.load(TFIDF_FILE)
 
 
-SYSTEM_PROMPT = """
-You are a helpful, concise assistant.
-
-Rules:
-- Answer clearly and directly
-- Keep responses short unless explanation is required
-- Do NOT mention databases or SQL
-- Do NOT hallucinate unknown facts
-"""
-
-EXCEL_FILE = "online_answers.xlsx"
-SIMILARITY_THRESHOLD = 0.3
-
-tfidf_data = joblib.load("tfidf_index.joblib")
-
-def save_online_answer(question, answer):
-    if not os.path.exists(EXCEL_FILE):
-        wb = Workbook()
-        ws = wb.active
-        ws.append(["Question", "Answer", "Source"])
+def save_missed_query(user_query: str):
+    if os.path.exists(MISSED_FAQ_FILE):
+        with open(MISSED_FAQ_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
     else:
-        wb = load_workbook(EXCEL_FILE)
-        ws = wb.active
+        data = {"faqs": []}
 
-    ws.append([question, answer, "LLM"])
-    wb.save(EXCEL_FILE)
+    data["faqs"].append({
+        "id": "missed_question",
+        "patterns": [user_query],
+        "tags": ["unanswered"],
+        "answer": ""
+    })
+
+    with open(MISSED_FAQ_FILE, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
 
 
-def search_tfidf(user_query):
+def search_tfidf(user_query: str):
     vectorizer = tfidf_data["vectorizer"]
     tfidf_matrix = tfidf_data["tfidf_matrix"]
     answers = tfidf_data["answers"]
@@ -55,32 +49,13 @@ def search_tfidf(user_query):
 
 
 def fast_answer(user_query: str) -> str:
-    # 1. Try FAQ via TF-IDF
     result = search_tfidf(user_query)
 
     if result:
         return result
 
-    # 2. Fallback to LLM (online)
-    messages = [
-        {"role": "system", "content": SYSTEM_PROMPT},
-        {"role": "user", "content": user_query}
-    ]
-
-    response = call_llm(
-        messages=messages,
-        model=MODEL
-    )
-
-    answer = response.get("content", "").strip()
-
-    if not answer:
-        return "Sorry, I couldn't find an answer."
-
-    # 3. Store ONLINE answer in Excel
-    save_online_answer(user_query, answer)
-
-    return answer
+    save_missed_query(user_query)
+    return DEFAULT_ANSWER
 
 
 if __name__ == "__main__":
