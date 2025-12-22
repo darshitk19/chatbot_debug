@@ -10,6 +10,7 @@ from chat.ui import bot, user, next_prompt, business_card
 
 from text_to_sql import generate_sql
 from fast_result import fast_answer
+from search_online import search_online_and_save
 
 # -------------------------------------------------
 # INIT
@@ -139,9 +140,26 @@ elif intent == "SEARCH":
         conn.close()
 
         if not rows:
-            st.session_state.chat_history.append(
-                bot("❌ No results found.\n\n" + next_prompt())
-            )
+            try:
+                online_results = search_online_and_save(user_input)
+            except Exception as e:
+                st.session_state.chat_history.append(
+                    bot(f"⚠️ Online search failed: {e}\n\n" + next_prompt())
+                )
+                st.rerun()
+
+            if not online_results:
+                st.session_state.chat_history.append(
+                    bot("❌ No local or online results found.\n\n" + next_prompt())
+                )
+            else:
+                reply = "🌐 **No local results found. Here’s what I found online:**\n\n"
+
+                for r in online_results:
+                    reply += business_card(r)
+
+                reply +=  next_prompt()
+                st.session_state.chat_history.append(bot(reply))
         else:
             reply = "## 🔍 Search Results\n\n"
             for r in rows:

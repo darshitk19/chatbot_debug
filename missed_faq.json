@@ -9,6 +9,16 @@
         "unanswered"
       ],
       "answer": ""
+    },
+    {
+      "id": "missed_question",
+      "patterns": [
+        "exit"
+      ],
+      "tags": [
+        "unanswered"
+      ],
+      "answer": ""
     }
   ]
 }
