@@ -1,3 +1,4 @@
+#ui.py
 import streamlit as st
 
 def business_card(b):
@@ -17,9 +18,8 @@ border-radius:14px;padding:16px;margin-bottom:14px;">
 def next_prompt():
     return (
         "### 🤖 What would you like to do next?\n\n"
-        "1️⃣ **Show my businesses**\n"
-        "2️⃣ **Update my business**\n\n"
-        "💡 *You can also just type anything to search*\n"
+        # Links will be rendered here via app.py
+        "\n💡 *You can also just type anything to search*\n"
         "_Example: best biryani in chirala_"
     )
 

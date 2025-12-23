@@ -1,13 +1,17 @@
+#login.py
 import streamlit as st
 from business_by_phone import get_businesses_by_phone
 
 def login_ui():
     st.subheader("📞 Login to continue")
 
-    phone = st.text_input("Enter your phone number")
+    with st.form("login_form"):
+        phone = st.text_input("Enter your phone number")
+        submit = st.form_submit_button("Continue")
 
-    if st.button("Continue"):
-        phone = phone.strip()
+    if submit:
+        # Normalize: remove spaces and leading zeros
+        phone = phone.replace(" ", "").lstrip("0")
 
         if len(phone) < 6:
             st.error("Invalid phone number")

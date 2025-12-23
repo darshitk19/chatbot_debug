@@ -1,3 +1,4 @@
+#state.py
 import streamlit as st
 
 def init_state():
@@ -9,7 +10,9 @@ def init_state():
         "mode": None,
         "update_field": None,
         "chat_history": [],
-        "pending_suggestions": []  # 🔥 NEW
+        "pending_suggestions": [],
+        "temp_input": None,
+        "is_silent": False
     }
 
     for k, v in defaults.items():

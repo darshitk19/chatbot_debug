@@ -1,3 +1,4 @@
+#suggestions.py
 def analyze_business(business: dict):
     """
     Returns a list of improvement suggestions
@@ -13,7 +14,7 @@ def analyze_business(business: dict):
                 "A website increases customer trust and helps your business "
                 "rank higher on Google search."
             ),
-            "action": "Add website now"
+            "action": "🌐Add website now"
         })
 
     # Category missing
@@ -25,7 +26,7 @@ def analyze_business(business: dict):
                 "Category helps customers find you when they search "
                 "for services near them."
             ),
-            "action": "Add category"
+            "action": "👉Add category"
         })
 
     # Low reviews
@@ -36,7 +37,7 @@ def analyze_business(business: dict):
             "reason": (
                 "Businesses with more reviews get more calls and visits."
             ),
-            "action": "Learn how to get more reviews"
+            "action": "👉Learn how to get more reviews"
         })
 
     return suggestions

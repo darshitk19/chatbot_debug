@@ -3,16 +3,26 @@ import joblib
 import numpy as np
 import os
 from sklearn.metrics.pairwise import cosine_similarity
+import sqlite3
 
-TFIDF_FILE = "tfidf_index.joblib"
-MISSED_FAQ_FILE = "missed_faq.json"
+# ✅ ADD THIS (important)
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+TFIDF_FILE = os.path.join(BASE_DIR, "tfidf_index.joblib")
+MISSED_FAQ_FILE = os.path.join(BASE_DIR, "missed_faq.json")
+
 SIMILARITY_THRESHOLD = 0.35
 
-DEFAULT_ANSWER = "Sorry, I don't have an answer for that right now. Describe you'r question in detail"
+DEFAULT_ANSWER = "Sorry, I don't have an answer for that right now. Describe your question in detail"
+
+# ✅ SAFE LOAD
+if not os.path.exists(TFIDF_FILE):
+    raise FileNotFoundError(
+        f"TF-IDF index not found at {TFIDF_FILE}. "
+        "Run the TF-IDF training script first."
+    )
 
 tfidf_data = joblib.load(TFIDF_FILE)
-
-
 def save_missed_query(user_query: str):
     if os.path.exists(MISSED_FAQ_FILE):
         with open(MISSED_FAQ_FILE, "r", encoding="utf-8") as f:

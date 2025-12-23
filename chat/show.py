@@ -1,3 +1,4 @@
+#show.py
 import streamlit as st
 from chat.ui import business_card, next_prompt, bot
 from chat.suggestions import analyze_business
@@ -12,13 +13,11 @@ def show_businesses():
 
     if suggestions:
         reply += "\n---\n### ⚠️ Suggestions to improve your business\n\n"
-
-        for i, s in enumerate(suggestions, start=1):
-            reply += (
-                f"**{i}. {s['title']}**\n\n"
-                f"{s['reason']}\n\n"
-                f"👉 Type **{i}** to **{s['action']}**\n\n"
-            )
+        
+        for i, sug in enumerate(suggestions):
+            reply += f"{i+1}. {sug['title']}\n\n{sug['reason']}\n\n👉 Type {i+1} to {sug['action']}\n\n"
+        
+        reply += "0️⃣ Back to Menu"
 
         # 🔥 ENTER SUGGESTION MODE
         st.session_state.pending_suggestions = suggestions

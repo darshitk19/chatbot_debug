@@ -10,7 +10,11 @@
         "why should i use this website",
         "what can i find on city hang around"
       ],
-      "tags": ["about", "website", "platform"],
+      "tags": [
+        "about",
+        "website",
+        "platform"
+      ],
       "answer": "CityHangAround is a city discovery platform that helps users explore places, hangout spots, food locations, and popular destinations within a city. The website is designed to help people decide where to go and what to explore locally."
     },
     {
@@ -22,7 +26,10 @@
         "company behind city hang around",
         "who are you"
       ],
-      "tags": ["about", "company"],
+      "tags": [
+        "about",
+        "company"
+      ],
       "answer": "CityHangAround is built to make local exploration easier by organizing city places, hangout spots, and attractions in one place. The goal is to provide useful and accessible information for people looking to explore their city."
     },
     {
@@ -34,7 +41,10 @@
         "how to find locations",
         "how to browse hangout spots"
       ],
-      "tags": ["usage", "navigation"],
+      "tags": [
+        "usage",
+        "navigation"
+      ],
       "answer": "You can use CityHangAround by browsing categories, searching for places, or exploring city-specific listings. Simply open a category or listing to view details about locations and hangout spots."
     },
     {
@@ -46,7 +56,10 @@
         "where can i search locations",
         "how to look for places"
       ],
-      "tags": ["search", "places"],
+      "tags": [
+        "search",
+        "places"
+      ],
       "answer": "Use the search or browsing features on the website to find places based on city, category, or interest. Listings provide information to help you decide where to go."
     },
     {
@@ -57,7 +70,10 @@
         "open place information",
         "view hangout information"
       ],
-      "tags": ["places", "details"],
+      "tags": [
+        "places",
+        "details"
+      ],
       "answer": "Click on any place or listing to view its details. Each listing provides information relevant to that location to help users understand what the place offers."
     },
     {
@@ -68,7 +84,10 @@
         "can i use website without account",
         "do i need to sign up"
       ],
-      "tags": ["account", "access"],
+      "tags": [
+        "account",
+        "access"
+      ],
       "answer": "Most content on CityHangAround can be browsed without creating an account. Certain features may require login if account-based functionality is enabled."
     },
     {
@@ -79,7 +98,10 @@
         "register on city hang around",
         "create new account"
       ],
-      "tags": ["account", "registration"],
+      "tags": [
+        "account",
+        "registration"
+      ],
       "answer": "If account registration is available, you can create an account by visiting the registration page and submitting the required details."
     },
     {
@@ -90,7 +112,10 @@
         "unable to sign in",
         "login problem"
       ],
-      "tags": ["login", "error"],
+      "tags": [
+        "login",
+        "error"
+      ],
       "answer": "If you are facing login issues, ensure your credentials are correct. If the problem continues, try resetting your password or contacting support."
     },
     {
@@ -101,7 +126,10 @@
         "recover account password",
         "password recovery"
       ],
-      "tags": ["password", "security"],
+      "tags": [
+        "password",
+        "security"
+      ],
       "answer": "Use the password reset option on the login page to receive instructions for creating a new password."
     },
     {
@@ -112,7 +140,10 @@
         "mobile version available",
         "use city hang around on mobile"
       ],
-      "tags": ["mobile", "compatibility"],
+      "tags": [
+        "mobile",
+        "compatibility"
+      ],
       "answer": "CityHangAround is designed to be responsive and can be accessed on mobile devices using a modern web browser."
     },
     {
@@ -123,7 +154,10 @@
         "browser compatibility",
         "best browser for website"
       ],
-      "tags": ["browser", "technical"],
+      "tags": [
+        "browser",
+        "technical"
+      ],
       "answer": "The website works best on modern browsers such as Chrome, Firefox, Edge, and Safari."
     },
     {
@@ -134,7 +168,10 @@
         "site loading slow",
         "page stuck"
       ],
-      "tags": ["performance", "error"],
+      "tags": [
+        "performance",
+        "error"
+      ],
       "answer": "If pages are not loading properly, refresh the page, check your internet connection, or try opening the website in another browser."
     },
     {
@@ -145,7 +182,10 @@
         "how reliable is the data",
         "accuracy of listings"
       ],
-      "tags": ["content", "trust"],
+      "tags": [
+        "content",
+        "trust"
+      ],
       "answer": "CityHangAround aims to provide accurate and useful information, but details may change over time. Users are encouraged to verify information directly with the place if needed."
     },
     {
@@ -156,7 +196,10 @@
         "how to get help",
         "support email"
       ],
-      "tags": ["contact", "support"],
+      "tags": [
+        "contact",
+        "support"
+      ],
       "answer": "You can reach out using the Contact Us page available on the website for any questions or support requests."
     },
     {
@@ -167,7 +210,10 @@
         "report website issue",
         "how to report error"
       ],
-      "tags": ["report", "issue"],
+      "tags": [
+        "report",
+        "issue"
+      ],
       "answer": "If you notice incorrect information or technical issues, use the contact form to report the problem so it can be reviewed."
     },
     {
@@ -178,7 +224,10 @@
         "new features coming",
         "website updates"
       ],
-      "tags": ["updates", "features"],
+      "tags": [
+        "updates",
+        "features"
+      ],
       "answer": "CityHangAround may introduce new features and improvements over time to enhance user experience and expand available content."
     },
     {
@@ -190,7 +239,11 @@
         "submit business listing",
         "add place to city hang around"
       ],
-      "tags": ["business", "listing", "add"],
+      "tags": [
+        "business",
+        "listing",
+        "add"
+      ],
       "answer": "To add a business or place, look for an option related to adding or submitting a listing on the website. Fill in the required business details and submit the form for review if applicable."
     },
     {
@@ -201,7 +254,10 @@
         "list my shop on city hang around",
         "how to get my business listed"
       ],
-      "tags": ["business", "listing"],
+      "tags": [
+        "business",
+        "listing"
+      ],
       "answer": "Businesses can be listed by submitting their information through the listing or submission section of the website. Once submitted, the listing may be reviewed before being published."
     },
     {
@@ -212,7 +268,10 @@
         "add business information",
         "submit place details"
       ],
-      "tags": ["business", "upload"],
+      "tags": [
+        "business",
+        "upload"
+      ],
       "answer": "When adding a business, you will be asked to provide details such as name, category, location, and description. Make sure the information is accurate before submitting."
     },
     {
@@ -223,7 +282,10 @@
         "add images to listing",
         "upload place pictures"
       ],
-      "tags": ["upload", "images"],
+      "tags": [
+        "upload",
+        "images"
+      ],
       "answer": "If image upload is available, you can add photos while submitting or editing a listing. Ensure images meet the supported format and size requirements."
     },
     {
@@ -234,7 +296,10 @@
         "change listing details",
         "modify my business listing"
       ],
-      "tags": ["business", "edit"],
+      "tags": [
+        "business",
+        "edit"
+      ],
       "answer": "To edit a business listing, access the listing management section if available and update the required details. Changes may be reviewed before being applied."
     },
     {
@@ -245,7 +310,10 @@
         "listing review process",
         "is business listing approved automatically"
       ],
-      "tags": ["business", "approval"],
+      "tags": [
+        "business",
+        "approval"
+      ],
       "answer": "Submitted business listings may go through a review process to ensure accuracy and relevance. Approval time can vary depending on verification requirements."
     },
     {
@@ -256,7 +324,10 @@
         "how to remove shop listing",
         "unlist my business"
       ],
-      "tags": ["business", "remove"],
+      "tags": [
+        "business",
+        "remove"
+      ],
       "answer": "If you need to remove a business listing, contact support or use the listing management option if available to request removal."
     },
     {
@@ -267,7 +338,10 @@
         "eligibility for business listing",
         "who is allowed to add listings"
       ],
-      "tags": ["business", "access"],
+      "tags": [
+        "business",
+        "access"
+      ],
       "answer": "Business listings are typically added by business owners or authorized representatives. Some listings may require verification before being published."
     },
     {
@@ -278,7 +352,10 @@
         "business listing charges",
         "do i have to pay to add business"
       ],
-      "tags": ["business", "pricing"],
+      "tags": [
+        "business",
+        "pricing"
+      ],
       "answer": "Whether business listings are free or paid depends on the website's listing policy. Please check the website for any pricing or promotional details."
     },
     {
@@ -289,7 +366,10 @@
         "business listing not showing",
         "listing visibility time"
       ],
-      "tags": ["business", "visibility"],
+      "tags": [
+        "business",
+        "visibility"
+      ],
       "answer": "After submission and approval, business listings should appear on the website. If a listing is not visible, it may still be under review."
     },
     {
@@ -300,7 +380,10 @@
         "if my business is already listed",
         "how do i take ownership of my business page"
       ],
-      "tags": ["business", "claim"],
+      "tags": [
+        "business",
+        "claim"
+      ],
       "answer": "If your business is already listed, you can claim it by verifying ownership through the website's business claim process, which may involve providing business proof or contact details."
     },
     {
@@ -311,7 +394,10 @@
         "browse city listings",
         "choose a city on website"
       ],
-      "tags": ["search", "location"],
+      "tags": [
+        "search",
+        "location"
+      ],
       "answer": "Use the city selector or search by city name to explore local listings, events, services, restaurants, and groups specific to that city."
     },
     {
@@ -322,7 +408,10 @@
         "services in my area",
         "categories of places"
       ],
-      "tags": ["navigation", "categories"],
+      "tags": [
+        "navigation",
+        "categories"
+      ],
       "answer": "Navigate the website's category menu to browse listings by type such as restaurants, hotels, services, shopping, and more within your chosen city."
     },
     {
@@ -333,7 +422,10 @@
         "what events are available",
         "upcoming events near me"
       ],
-      "tags": ["events", "explore"],
+      "tags": [
+        "events",
+        "explore"
+      ],
       "answer": "Visit the Events page to view current and upcoming local events such as concerts, fairs, workshops, and community meetups."
     },
     {
@@ -344,7 +436,10 @@
         "social groups on website",
         "how to participate in community"
       ],
-      "tags": ["community", "groups"],
+      "tags": [
+        "community",
+        "groups"
+      ],
       "answer": "Use the Groups section to find and join community groups based on interests like health, hobbies, or local discussions. You can engage and share content with group members."
     },
     {
@@ -355,7 +450,10 @@
         "sign in with social account",
         "login options"
       ],
-      "tags": ["login", "account"],
+      "tags": [
+        "login",
+        "account"
+      ],
       "answer": "CityHangAround allows login using email/password or social accounts such as Google or Facebook for quick access."
     },
     {
@@ -366,7 +464,10 @@
         "what information is collected",
         "data protection"
       ],
-      "tags": ["privacy", "data"],
+      "tags": [
+        "privacy",
+        "data"
+      ],
       "answer": "The site collects user data such as account details, usage information, and business listing information to provide and improve services. You can review the full privacy policy on the dedicated policy page."
     },
     {
@@ -378,7 +479,11 @@
         "save hangout spot",
         "where are my saved places"
       ],
-      "tags": ["user", "saved", "favorites"],
+      "tags": [
+        "user",
+        "saved",
+        "favorites"
+      ],
       "answer": "Logged-in users can save or bookmark places to easily access them later. Saved places are available in the user account section for quick reference."
     },
     {
@@ -389,7 +494,10 @@
         "get updates from business",
         "how to follow listings"
       ],
-      "tags": ["follow", "business"],
+      "tags": [
+        "follow",
+        "business"
+      ],
       "answer": "Users can follow businesses or places to stay updated with changes, posts, or announcements related to those listings."
     },
     {
@@ -400,7 +508,10 @@
         "user profile purpose",
         "profile on city hang around"
       ],
-      "tags": ["profile", "user"],
+      "tags": [
+        "profile",
+        "user"
+      ],
       "answer": "Your user profile helps personalize your experience by storing saved places, group participation, business interactions, and account activity."
     },
     {
@@ -411,7 +522,10 @@
         "post a comment",
         "leave feedback"
       ],
-      "tags": ["comment", "interaction"],
+      "tags": [
+        "comment",
+        "interaction"
+      ],
       "answer": "Logged-in users can comment on listings, posts, or discussions where commenting is enabled to share opinions or feedback."
     },
     {
@@ -422,7 +536,10 @@
         "register for events",
         "event participation"
       ],
-      "tags": ["events", "user"],
+      "tags": [
+        "events",
+        "user"
+      ],
       "answer": "Users can view and participate in listed events. Some events may require confirmation or registration through the event page."
     },
     {
@@ -433,7 +550,10 @@
         "create new event",
         "submit local event"
       ],
-      "tags": ["events", "create"],
+      "tags": [
+        "events",
+        "create"
+      ],
       "answer": "If enabled, users or businesses can add events by submitting event details through the events section. Events may require review before being published."
     },
     {
@@ -444,7 +564,10 @@
         "alerts from website",
         "activity notifications"
       ],
-      "tags": ["notifications", "updates"],
+      "tags": [
+        "notifications",
+        "updates"
+      ],
       "answer": "Users may receive notifications related to saved places, followed businesses, group activity, or events."
     },
     {
@@ -455,7 +578,10 @@
         "report inappropriate post",
         "flag content"
       ],
-      "tags": ["report", "moderation"],
+      "tags": [
+        "report",
+        "moderation"
+      ],
       "answer": "If you encounter incorrect or inappropriate content, you can report it using available reporting options or by contacting support."
     }
   ]

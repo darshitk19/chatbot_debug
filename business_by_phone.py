@@ -21,9 +21,9 @@ def get_businesses_by_phone(phone: str):
             website,
             area
         FROM google_maps_listings
-        WHERE phone_number LIKE ?
+        WHERE LTRIM(REPLACE(phone_number, ' ', ''), '0') = ?
         """,
-        (f"%{phone}%",)
+        (phone,)
     )
 
     rows = cursor.fetchall()

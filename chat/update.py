@@ -1,3 +1,4 @@
+#updates.py
 import streamlit as st
 from business_update import update_business
 from business_by_phone import get_businesses_by_phone
@@ -14,25 +15,33 @@ FIELDS = {
 }
 
 def update_flow(user_input):
+    val = user_input.strip()
+
     # STEP 1: select field
     if not st.session_state.update_field:
-        field = FIELDS.get(user_input.strip())
+        if val == "0":
+            # Exit update mode entirely
+            st.session_state.mode = None
+            return bot(next_prompt())
+
+        field = FIELDS.get(val)
 
         if not field:
             return bot(
-                "❌ Please choose a valid option:\n\n"
-                "1️⃣ Name\n"
-                "2️⃣ Address\n"
-                "3️⃣ Phone\n"
-                "4️⃣ Website\n"
-                "5️⃣ Category\n"
-                "6️⃣ Area"
+                "❌ **Please choose a field to update:**\n\n"
+                # Links will be rendered here
             )
 
         st.session_state.update_field = field
-        return bot(f"✏️ Please enter the new **{field.replace('_', ' ')}**")
+        return bot(
+            f"✏️ Please enter the new **{field.replace('_', ' ')}**\n\n"
+            "(Type **0** to cancel)"
+        )
 
     # STEP 2: save value
+    if val == "0":
+        st.session_state.update_field = None
+        return bot("📍 **Update cancelled.** What field would you like to update?")
     update_business(
         st.session_state.businesses[0]["id"],
         {st.session_state.update_field: user_input}
@@ -57,12 +66,6 @@ def update_flow(user_input):
     suggestions = analyze_business(business)
     if suggestions:
         reply += "\n---\n### ⚠️ Remaining suggestions\n\n"
-        for i, s in enumerate(suggestions, start=1):
-            reply += (
-                f"**{i}. {s['title']}**\n\n"
-                f"{s['reason']}\n\n"
-                f"👉 Type **{i}** to **{s['action']}**\n\n"
-            )
         st.session_state.pending_suggestions = suggestions
         st.session_state.mode = "suggestions"
     else:

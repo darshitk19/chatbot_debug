@@ -1,3 +1,4 @@
+#route.py
 from sql_detector import needs_sql
 
 def detect_intent(text: str) -> str:
@@ -10,6 +11,8 @@ def detect_intent(text: str) -> str:
         return "SHOW"
     if t == "2":
         return "UPDATE"
+    if t == "0":
+        return "SKIP"  
 
     # -------------------------------------------------
     # 4️⃣ SEARCH (DATABASE)
