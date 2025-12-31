@@ -5,22 +5,43 @@ def detect_intent(text: str) -> str:
     t = text.strip().lower()
 
     # -------------------------------------------------
-    # 1️⃣ STRICT NUMBER COMMANDS
+    # 1️⃣ COMMAND KEYWORDS (checked BEFORE LLM call)
     # -------------------------------------------------
-    if t == "1":
+    
+    # UPDATE must be checked FIRST (before SHOW) because "my business" is substring of "update my business"
+    update_keywords = ["update my business", "update my businesses", "update business", "update businesses", "edit business", "edit businesses", "modify business", "modify businesses", "2"]
+    for kw in update_keywords:
+        if kw in t or t == kw:
+            return "UPDATE"
+    
+    # SHOW variations - check after UPDATE to avoid false matches
+    show_keywords = ["show my business", "show my businesses", "show business", "show businesses", "view business", "see business", "1"]
+    for kw in show_keywords:
+        if kw in t or t == kw:
+            return "SHOW"
+    
+    # Handle "my business" and "my businesses" separately (only if no update/edit/modify prefix)
+    if t in ["my business", "my businesses"]:
         return "SHOW"
-    if t == "2":
-        return "UPDATE"
-    if t == "0":
-        return "SKIP"  
+    
+    # SKIP/BACK variations
+    skip_keywords = ["skip", "back", "menu", "home", "0"]
+    for kw in skip_keywords:
+        if kw in t or t == kw:
+            return "SKIP"
 
     # -------------------------------------------------
-    # 4️⃣ SEARCH (DATABASE)
+    # 2️⃣ SEARCH (DATABASE) - Only if not a command
     # -------------------------------------------------
-    if needs_sql(text):
-        return "SEARCH"
+    try:
+        if needs_sql(text):
+            return "SEARCH"
+    except Exception:
+        # If LLM fails, treat as general query
+        pass
 
     # -------------------------------------------------
-    # 5️⃣ GENERAL KNOWLEDGE
+    # 3️⃣ GENERAL KNOWLEDGE (fallback)
     # -------------------------------------------------
     return "GENERAL"
+

@@ -54,10 +54,10 @@ def _normalize_results(raw: List[Dict]) -> List[Dict]:
 
 def search_online_and_save(query: str) -> List[Dict]:
     if not query or not query.strip():
-        raise ValueError("Search query cannot be empty")
+        return []
 
     prompt = f"""
-Return a JSON array of local businesses relevant to this query:
+Return a JSON array of 5 local businesses relevant to this query:
 
 "{query}"
 
@@ -65,36 +65,67 @@ Each object MUST contain exactly these fields:
 {", ".join(REQUIRED_FIELDS.keys())}
 
 Rules:
-- Output ONLY valid JSON
-- No markdown
+- Output ONLY valid JSON array
+- No markdown code blocks
 - No explanations
+- No apologies
+- If you don't know real businesses, create realistic examples based on the query
 """
 
-    message = call_llm(
-        messages=[{"role": "user", "content": prompt}],
-        model=MODEL
-    )
-
     try:
-        raw_results = json.loads(message["content"])
-    except json.JSONDecodeError:
-        raise RuntimeError("LLM returned invalid JSON")
+        message = call_llm(
+            messages=[{"role": "user", "content": prompt}],
+            model=MODEL
+        )
+        
+        content = message.get("content", "").strip()
+        
+        # Try to extract JSON from markdown code blocks if present
+        if "```json" in content:
+            content = content.split("```json")[1].split("```")[0].strip()
+        elif "```" in content:
+            content = content.split("```")[1].split("```")[0].strip()
+        
+        # Filter out garbage responses
+        garbage_phrases = [
+            "website works best",
+            "modern browsers",
+            "I cannot",
+            "I'm sorry",
+            "I don't have access"
+        ]
+        content_lower = content.lower()
+        for phrase in garbage_phrases:
+            if phrase in content_lower:
+                print(f"Online search returned garbage: {content[:100]}")
+                return []
+        
+        raw_results = json.loads(content)
+        
+    except json.JSONDecodeError as e:
+        print(f"JSON decode error: {e}")
+        return []
+    except Exception as e:
+        print(f"Online search error: {e}")
+        return []
 
     if not isinstance(raw_results, list) or not raw_results:
         return []
 
     results = _normalize_results(raw_results)
+    
+    # Filter out results with no name
+    results = [r for r in results if r.get("name") and r["name"].strip()]
 
     # ----- Save to Excel -----
-    df = pd.DataFrame(results)
-
-    try:
-        existing = pd.read_excel(EXCEL_FILE)
-        df = pd.concat([existing, df], ignore_index=True)
-    except FileNotFoundError:
-        pass
-
-    df.to_excel(EXCEL_FILE, index=False)
+    if results:
+        df = pd.DataFrame(results)
+        try:
+            existing = pd.read_excel(EXCEL_FILE)
+            df = pd.concat([existing, df], ignore_index=True)
+        except FileNotFoundError:
+            pass
+        df.to_excel(EXCEL_FILE, index=False)
 
     return results
 

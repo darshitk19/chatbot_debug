@@ -19,7 +19,9 @@ def get_businesses_by_phone(phone: str):
             category,
             subcategory,
             website,
-            area
+            area,
+            city,
+            state
         FROM google_maps_listings
         WHERE LTRIM(REPLACE(phone_number, ' ', ''), '0') = ?
         """,

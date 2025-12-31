@@ -13,7 +13,7 @@ MISSED_FAQ_FILE = os.path.join(BASE_DIR, "missed_faq.json")
 
 SIMILARITY_THRESHOLD = 0.35
 
-DEFAULT_ANSWER = "Sorry, I don't have an answer for that right now. Describe your question in detail"
+DEFAULT_ANSWER = "⚠️ **Sorry, I didn't understand that.** Please **write a proper question** or choose an option from the menu below."
 
 # ✅ SAFE LOAD
 if not os.path.exists(TFIDF_FILE):

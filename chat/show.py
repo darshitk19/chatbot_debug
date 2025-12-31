@@ -12,19 +12,25 @@ def show_businesses():
     suggestions = analyze_business(business)
 
     if suggestions:
-        reply += "\n---\n### ⚠️ Suggestions to improve your business\n\n"
+        reply += "\n ⚠️ Suggestions to improve your business \n\n"
         
-        for i, sug in enumerate(suggestions):
-            reply += f"{i+1}. {sug['title']}\n\n{sug['reason']}\n\n👉 Type {i+1} to {sug['action']}\n\n"
-        
-        reply += "0️⃣ Back to Menu"
+        editable_sugs = [s for s in suggestions if s['field'] != "reviews"]
+        info_sugs = [s for s in suggestions if s['field'] == "reviews"]
 
-        # 🔥 ENTER SUGGESTION MODE
-        st.session_state.pending_suggestions = suggestions
+        for i, sug in enumerate(editable_sugs):
+            reply += f"{i+1}. **{sug['title']}**\n{sug['reason']}\n👉 Type **{i+1}** to {sug['action']}\n\n"
+        
+        for sug in info_sugs:
+            reply += f"ℹ️ **{sug['title']}**\n{sug['reason']}\n\n"
+        
+        reply += "\n0️⃣ Back to Menu"
+
+        # 🔥 ENTER SUGGESTION MODE (Only editable ones get numbers)
+        st.session_state.pending_suggestions = editable_sugs
         st.session_state.mode = "suggestions"
 
     else:
         # ✅ Only show menu if NO suggestions
-        reply += "\n---\n" + next_prompt()
+        reply += "\n" + next_prompt()
 
     st.session_state.chat_history.append(bot(reply))
